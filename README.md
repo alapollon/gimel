@@ -48,6 +48,7 @@ All ongoing work, including new features and routine bug-fixes, will happen in
 If you’re starting a new project or upgrading an existing one, please use the
 `go.yaml.in/yaml/v4` import path.
 
+## specification
 
 ## Compatibility
 
